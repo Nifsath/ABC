@@ -1,0 +1,4 @@
+- [x] Add Reset button to `activity_register.xml`
+- [x] Initialize and implement Reset logic in `RegisterActivity.java`
+- [x] Verify form clearing functionality
+- [x] Create walkthrough

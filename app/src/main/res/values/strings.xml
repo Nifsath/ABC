@@ -1,0 +1,10 @@
+<resources>
+
+    <string name="app_name">HandConnect</string>
+
+    <string-array name="language_array">
+        <item>English</item>
+        <item>Tamil</item>
+    </string-array>
+
+</resources>

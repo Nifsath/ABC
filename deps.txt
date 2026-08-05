@@ -1,0 +1,3 @@
+Starting a Gradle Daemon, 1 busy and 3 stopped Daemons could not be reused, use --status for details
+Calculating task graph as configuration cache cannot be reused because init script '..\..\AppData\Local\Temp\ijMapper1.gradle' and 4 more have been removed.
+Configuration cache entry stored.
